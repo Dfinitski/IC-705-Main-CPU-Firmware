@@ -1,0 +1,8 @@
+o/
+ot/
+ho/
+o.raw
+*.o
+*.elf
+__pycache__/
+*.pyc

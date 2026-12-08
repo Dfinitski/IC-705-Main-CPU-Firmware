@@ -1,0 +1,1 @@
+--target=armv7a-none-eabi -mcpu=cortex-a9 -marm -mfloat-abi=hard -mfpu=neon -O2 -ffreestanding -fno-builtin-printf -w -nostdinc -isystem /usr/lib/llvm-18/lib/clang/18/include -Iinc -Ic2 -mno-movt -ffunction-sections -fdata-sections -DGIT_HASH="310777b" -DNDEBUG -Wno-incompatible-function-pointer-types

@@ -1,0 +1,1 @@
+-O2 -ffunction-sections -fdata-sections -DFDV_HOSTTEST -Ic2 -DGIT_HASH="x" -Wno-incompatible-pointer-types -Dmalloc=fdv_malloc -Dfree=fdv_free -Dcalloc=fdv_calloc -Drealloc=fdv_realloc -fcx-limited-range

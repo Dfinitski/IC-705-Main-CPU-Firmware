@@ -1,0 +1,21 @@
+/* unused FreeDV modes (700C/FSK/2400x/800XA/FSK_LDPC/2020): never selected by the module */
+int cohpsk_create(void) { return 0; }
+int cohpsk_demod(void) { return 0; }
+int cohpsk_destroy(void) { return 0; }
+int cohpsk_error_pattern_size(void) { return 0; }
+int cohpsk_get_demod_stats(void) { return 0; }
+int cohpsk_get_rx_bits_lower(void) { return 0; }
+int cohpsk_get_rx_bits_upper(void) { return 0; }
+int cohpsk_put_test_bits(void) { return 0; }
+int cohpsk_set_verbose(void) { return 0; }
+int fmfsk_destroy(void) { return 0; }
+int fmfsk_get_demod_stats(void) { return 0; }
+int freedv_2400a_open(void) { return 0; }
+int freedv_2400b_open(void) { return 0; }
+int freedv_800xa_open(void) { return 0; }
+int freedv_comprx_fsk(void) { return 0; }
+int freedv_floatrx(void) { return 0; }
+int freedv_fsk_ldpc_open(void) { return 0; }
+int fsk_destroy(void) { return 0; }
+int fsk_get_demod_stats(void) { return 0; }
+int fvhff_destroy_deframer(void) { return 0; }
